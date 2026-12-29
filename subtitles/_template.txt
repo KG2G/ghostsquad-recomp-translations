@@ -696,3 +696,26 @@ SHOT_SELECTOR =    # rows 1
 ACTION_BUTTON =    # rows 1
 STAMP_CLEAR =    # rows 2
 STAMP_ABORTED =    # rows 2
+
+# The player data screen (entry, customize), the tutorial firing modes.
+SELECT_WEAPON =    # rows 2
+SELECT_NAME =    # rows 2
+SELECT_COSTUME =    # rows 2
+ACCEPTING_ENTRY =    # rows 2
+PLEASE_WAIT =    # rows 2
+CONFIG =    # rows 1
+SUBTITLES_ON =    # rows 3
+SUBTITLES_OFF =    # rows 3
+APPEARANCE_SIMPLE =    # rows 3
+APPEARANCE_NORMAL =    # rows 3
+CHANGE_APPEARANCE =    # rows 2
+CHARACTER_CHANGE =    # rows 2
+GAME_START =    # rows 2
+OK =    # rows 1
+NEXT =    # rows 1
+CUSTOMIZE =    # rows 1
+BACK =    # rows 1
+TIME =    # rows 1
+MODE_3SHOT_BURST =    # rows 1
+MODE_SEMI_AUTO =    # rows 1
+MODE_FULL_AUTO =    # rows 1
