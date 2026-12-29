@@ -1,13 +1,15 @@
 # ghostsquad-recomp translations
 
-Fan translations of Ghost Squad's subtitles for [ghostsquad-recomp](https://github.com/KG2G/ghostsquad-recomp).
+Fan translations of Ghost Squad's subtitles and on-screen words for [ghostsquad-recomp](https://github.com/KG2G/ghostsquad-recomp).
 
-The game's own subtitles are pictures. ghostsquad-recomp hides a subtitle picture and draws the translated line in its
-place, in the Commander panel where the game shows it. This repository holds those translations, one text file per
-language.
+The game's own subtitles are pictures, and so is the rest of its English text: PRESS START BUTTON, HOLD YOUR FIRE,
+the IC card messages, the mission orders and tactic panels. ghostsquad-recomp hides such a picture and draws the
+translation in its place, in the picture's own colours, outline and lettering. This repository holds those
+translations, one text file per language.
 
 **Nothing from the game is in here**: no pictures, no game files, and not the original English or Japanese lines.
-Only the subtitle IDs (like `J010_000S`) and the translations people write.
+Only the subtitle IDs (like `J010_000S`), the names of the words (like `SKIP_PROMPT`) and the translations people
+write.
 
 ## Using them
 
@@ -20,7 +22,7 @@ They are machine-assisted first versions: corrections from native speakers are w
 
 ## Files
 
-- `subtitles/_template.txt`: every subtitle ID, empty. Copy it to start a language.
+- `subtitles/_template.txt`: every subtitle ID and word name, empty. Copy it to start a language.
 - `subtitles/<code>.txt`: one language each, named by its code: `de`, `fr`, `es`, `it`, `ko`, `ru`, `zh`, ...
 
 ## Format
@@ -37,12 +39,29 @@ J010_002S =
 - `\t` (only in `V010_010S` and `J020_040S`) moves on to the next gap the game fills in with the code's colours.
 - An empty line keeps the game's own subtitle there, so a language can be filled in bit by bit.
 
+### Words
+
+```
+SKIP_PROMPT = The translated words
+KILL_WITHIN_SECONDS = Two rows:\n\tseconds!
+CIRCUIT_A_ON = Circuit A -\nPower |ON
+```
+
+- Below the subtitles, named by what they say. The same ` = ` lines.
+- `\n` starts a new row; rows don't wrap by themselves. The template's note after each name gives the rows the
+  game's picture has: about as many fit best (the text is drawn as tall as the original's, narrower when longer).
+- `\t` marks where the game draws a number (seconds, enemies, games left): keep as many as the note says, on the
+  same side of the text as in the original.
+- `|` switches to the row's next colour (the CIRCUIT lines: "Power" white, "ON" red / "OFF" blue).
+- Status lines (`PRESS_START`, `HOLD_YOUR_FIRE`, ...) are in capitals in the game; keep them so.
+
 ## Translating
 
 To see what a subtitle says, look at it in your own copy of the game. Please don't paste the original lines into this
 repository.
 
-Before sending changes, run `python3 tools/check.py`: it lists unknown IDs, broken lines and other mistakes.
+Before sending changes, run `python3 tools/check.py`: it lists unknown IDs, broken lines, missing `\t` or `|` and
+other mistakes.
 
 ## License
 
