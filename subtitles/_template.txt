@@ -660,3 +660,7 @@ SMOKE_GRENADE =    # rows 2
 TAC_MINE_DEFUSE =    # rows 1
 BOSS =    # rows 1
 A_AREA_OFF =    # rows 1
+
+# Printed letter by letter in the game's font (one row; CREDITS: the count follows it).
+CREDITS =    # rows 1
+FREE_PLAY =    # rows 1

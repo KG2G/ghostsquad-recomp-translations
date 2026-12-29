@@ -656,3 +656,5 @@ SMOKE_GRENADE = Rauch-\ngranate
 TAC_MINE_DEFUSE = Minen entschärfen
 BOSS = BOSS
 A_AREA_OFF = Bereich A aus
+FREE_PLAY = FREISPIEL
+CREDITS = KREDIT(E)

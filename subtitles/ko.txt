@@ -656,3 +656,5 @@ SMOKE_GRENADE = 연막탄
 TAC_MINE_DEFUSE = 지뢰 해체
 BOSS = 보스
 A_AREA_OFF = A 구역 꺼짐
+FREE_PLAY = 프리 플레이
+CREDITS = 크레딧

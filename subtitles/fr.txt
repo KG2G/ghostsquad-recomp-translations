@@ -656,3 +656,5 @@ SMOKE_GRENADE = Grenade\nfumigène
 TAC_MINE_DEFUSE = Déminage
 BOSS = BOSS
 A_AREA_OFF = Zone A éteinte
+FREE_PLAY = JEU LIBRE
+CREDITS = CRÉDIT(S)

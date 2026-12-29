@@ -656,3 +656,5 @@ SMOKE_GRENADE = 烟雾弹
 TAC_MINE_DEFUSE = 排雷
 BOSS = 头目
 A_AREA_OFF = A区 关
+FREE_PLAY = 免费游戏
+CREDITS = 币数

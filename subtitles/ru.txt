@@ -656,3 +656,5 @@ SMOKE_GRENADE = Дымовая\nграната
 TAC_MINE_DEFUSE = Разминирование
 BOSS = БОСС
 A_AREA_OFF = Зона A выкл.
+FREE_PLAY = БЕСПЛАТНО
+CREDITS = КРЕДИТЫ

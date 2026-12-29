@@ -656,3 +656,5 @@ SMOKE_GRENADE = Granada\nde humo
 TAC_MINE_DEFUSE = Desactivar minas
 BOSS = JEFE
 A_AREA_OFF = Zona A apagada
+FREE_PLAY = JUEGO LIBRE
+CREDITS = CRÉDITO(S)
