@@ -714,3 +714,4 @@ BIG_ABORTED = 中止
 MISSION_LEVEL = 任务等级
 TIME_UP = 时间到
 YOU_GAVE_UP = 你放弃了
+RELOAD = 装填

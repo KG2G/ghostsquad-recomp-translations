@@ -714,3 +714,4 @@ BIG_ABORTED = ПРЕРВАНА
 MISSION_LEVEL = УРОВЕНЬ МИССИИ
 TIME_UP = ВРЕМЯ ВЫШЛО
 YOU_GAVE_UP = ВЫ СДАЛИСЬ
+RELOAD = ПЕРЕЗАРЯДКА

@@ -726,3 +726,4 @@ BIG_ABORTED =    # rows 1
 MISSION_LEVEL =    # rows 1
 TIME_UP =    # rows 1
 YOU_GAVE_UP =    # rows 1
+RELOAD =    # rows 1
