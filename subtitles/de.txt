@@ -658,3 +658,7 @@ BOSS = BOSS
 A_AREA_OFF = Bereich A aus
 FREE_PLAY = FREISPIEL
 CREDITS = KREDIT(E)
+CALIB_TITLE = Visier des Gun Controllers einstellen
+CALIB_HINT = Auf die Mitte der Zielscheibe zielen und abdrücken
+PRESS_START_TO_SKIP = START: ÜBERSPRINGEN
+CALIBRATION = KALIBRIERUNG

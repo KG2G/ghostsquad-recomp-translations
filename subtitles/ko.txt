@@ -658,3 +658,7 @@ BOSS = 보스
 A_AREA_OFF = A 구역 꺼짐
 FREE_PLAY = 프리 플레이
 CREDITS = 크레딧
+CALIB_TITLE = 건 컨트롤러 조준 조정
+CALIB_HINT = 표적의 중앙을 조준하고 쏘세요
+PRESS_START_TO_SKIP = 스타트로 건너뛰기
+CALIBRATION = 보정

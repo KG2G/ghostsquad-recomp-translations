@@ -664,3 +664,9 @@ A_AREA_OFF =    # rows 1
 # Printed letter by letter in the game's font (one row; CREDITS: the count follows it).
 CREDITS =    # rows 1
 FREE_PLAY =    # rows 1
+
+# The aim calibration screen.
+CALIB_TITLE =    # rows 1
+CALIB_HINT =    # rows 1
+PRESS_START_TO_SKIP =    # rows 1
+CALIBRATION =    # rows 1

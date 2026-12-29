@@ -658,3 +658,7 @@ BOSS = 头目
 A_AREA_OFF = A区 关
 FREE_PLAY = 免费游戏
 CREDITS = 币数
+CALIB_TITLE = 光枪瞄准调整
+CALIB_HINT = 瞄准靶心并扣动扳机
+PRESS_START_TO_SKIP = 按开始键跳过
+CALIBRATION = 校准

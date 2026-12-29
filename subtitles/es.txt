@@ -658,3 +658,7 @@ BOSS = JEFE
 A_AREA_OFF = Zona A apagada
 FREE_PLAY = JUEGO LIBRE
 CREDITS = CRÉDITO(S)
+CALIB_TITLE = Ajuste de la mira de la pistola
+CALIB_HINT = Apunta al centro de la diana y dispara
+PRESS_START_TO_SKIP = START: SALTAR
+CALIBRATION = CALIBRACIÓN

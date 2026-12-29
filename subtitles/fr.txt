@@ -658,3 +658,7 @@ BOSS = BOSS
 A_AREA_OFF = Zone A éteinte
 FREE_PLAY = JEU LIBRE
 CREDITS = CRÉDIT(S)
+CALIB_TITLE = Réglage du viseur du pistolet
+CALIB_HINT = Visez le centre de la cible et tirez
+PRESS_START_TO_SKIP = START : PASSER
+CALIBRATION = CALIBRAGE

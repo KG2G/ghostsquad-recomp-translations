@@ -658,3 +658,7 @@ BOSS = БОСС
 A_AREA_OFF = Зона A выкл.
 FREE_PLAY = БЕСПЛАТНО
 CREDITS = КРЕДИТЫ
+CALIB_TITLE = Настройка прицела пистолета
+CALIB_HINT = Целься в центр мишени и стреляй
+PRESS_START_TO_SKIP = START — ПРОПУСТИТЬ
+CALIBRATION = КАЛИБРОВКА
